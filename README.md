@@ -31,7 +31,7 @@ To run the Medicine Delivery app locally, follow these steps:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/OlenaIa/Medicine-Delivery-app.git
+git clone https://github.com/munhugues/Medicine-Delivery-app.git
 ```
 
 2. Navigate to the project directory:
@@ -69,6 +69,4 @@ npm start
 - GitHub Pages: Used for hosting the Medicine Delivery app, accessible at
   [https://olenaia.github.io/Medicine-Delivery-app/](https://olenaia.github.io/Medicine-Delivery-app/).
 
-## Contributor
 
-- [Olena Iankovska](https://github.com/OlenaIa)

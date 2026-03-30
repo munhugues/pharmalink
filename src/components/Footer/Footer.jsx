@@ -4,8 +4,8 @@ const Footer = () => {
     return (
         <FooterStyle>
             <p>by </p>
-            <LinkStyle href="https://github.com/OlenaIa" target="_blank">
-                Olena Iankovska
+            <LinkStyle href="https://github.com/munhugues/" target="_blank">
+                Hugues MUNEZERO
             </LinkStyle>
         </FooterStyle>
     )
